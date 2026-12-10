@@ -2,28 +2,124 @@
 
 Play the SMB2 rolling game in ReSkate with 218 stages, four monkeys, selectable ball colours, Challenge courses, pause controls, replays, music and a spectator arcade cabinet.
 
-## Install
+## Which Super Monkey Ball do I need?
 
-Download the portable Windows importer from [Releases](https://github.com/hypnomalice/ReSkate-Super-Monkey-Ball-2/releases). Extract the complete kit to a writable folder, then drag your USA Super Monkey Ball 2 GameCube ISO, RVZ or GameCube CISO onto `Build Monkey Ball.cmd`.
+Use a disc image of **Super Monkey Ball 2 for the Nintendo GameCube, USA / NTSC-U edition**.
 
-The importer generates a complete `MonkeyBall.zip` from your disc. Import that ZIP into ReSkate Launcher and enable one copy of MonkeyBall. Disable the earlier MonkeyBallDiscTest plugin. Open **Plugins > Monkey Ball 2** in the game.
+| Detail | Supported / tested value |
+| --- | --- |
+| Game | Super Monkey Ball 2, the original GameCube release |
+| Region | USA / NTSC-U |
+| Disc game ID | `GM2E8P` |
+| Tested revision | Revision 0, also described as Rev 0 or the original USA release |
+| Accepted image formats | `.iso`, `.rvz`, GameCube `.ciso` |
+| Typical ISO filename | `Super Monkey Ball 2 (USA).iso` |
 
-The build runs at background CPU and disk priority and can take several minutes. Compressed images need additional temporary disk space. Choose a fresh output folder for another build.
+Use an image made from your own copy of that edition. The importer checks the game ID inside the image, so its filename can vary. Other regional editions, Super Monkey Ball 1, Super Monkey Ball Deluxe and Super Monkey Ball Banana Mania are outside this release's supported inputs. ZIP and 7z archives containing a disc image must be extracted first. Renaming a file's extension does not convert it between formats.
+
+For identifying the exact uncompressed ISO used for verification, its size is **1,459,978,240 bytes** and its SHA-256 is
+
+```text
+b3e40531405d0a7d1555689e6d30fb0e807f644b700c0a27d725956691571315
+```
+
+That whole-image checksum describes the reference ISO. RVZ and CISO files have their own sizes and checksums because they store the image differently.
+
+## Before you start
+
+Have a working **64-bit Windows ReSkate installation**, your supported SMB2 disc image, and several gigabytes of free working space. The generated full-mod ZIP is roughly **540 MB**, and the installed mod is about **1.15 GB**. Conversion also uses temporary space, including a temporary ISO when reading RVZ or CISO.
+
+The portable importer includes Python and its required libraries. Its first conversion can take tens of minutes, depending on your PC. It runs at background CPU and disk priority and prints progress for each conversion phase.
+
+## 1. Download and extract the importer
+
+1. Open the [GitHub Releases page](https://github.com/hypnomalice/ReSkate-Super-Monkey-Ball-2/releases).
+2. Expand **Assets** on the release you want to install.
+3. Download **`SMB2-r21-Importer-0.28.0.zip`** for the current release candidate. This is the portable importer download. GitHub's automatically generated **Source code** downloads are for working with the source checkout.
+4. Right-click the downloaded importer ZIP in Windows and choose **Extract All**.
+5. Extract the complete kit to a writable folder, such as `Documents\SMB2 Importer`.
+6. Open the extracted folder. You should see **`Build Monkey Ball.cmd`**, `import_smb2.py`, and the `runtime`, `converter` and `template` folders together.
+
+## 2. Build the complete mod from your disc
+
+1. Find your USA SMB2 `.iso`, `.rvz` or GameCube `.ciso` in File Explorer.
+2. Drag the image onto **`Build Monkey Ball.cmd`** in the extracted importer folder.
+3. A command window opens. Leave it open while the importer works.
+4. The importer converts the stages, characters, sounds, music, effects and HUD, then packages them with the plugin and cabinet. Stage progress reaches **218 / 218** before the later conversion phases finish.
+5. Wait for a final line beginning **`Created`** and ending in **`MonkeyBall.zip`**. This is the successful completion message.
+6. Press a key when the window asks. The completed **`MonkeyBall.zip`** is beside `Build Monkey Ball.cmd` in the importer folder.
+
+You can also double-click `Build Monkey Ball.cmd`, paste the full disc-image path at its prompt, and press Enter.
+
+**The resulting `MonkeyBall.zip` is the complete playable mod**, including the plugin code and the locally converted game assets. You can install this generated ZIP directly. The separate `MonkeyBall-0.28.0-Thunderstore.zip` download supplies the plugin and permitted cabinet resources with setup guidance before importing; the generated ZIP completes the installation.
+
+## 3. Install the generated ZIP in ReSkate
+
+1. Close the running game before installing or replacing the mod.
+2. Open **`ReSkateLauncher.exe`** for the ReSkate installation you want to use.
+3. Open the launcher's **Mods** page and select the profile you normally play with.
+4. Click **`+ ADD MOD`**, then **`Install a .zip...`**.
+5. Select the **`MonkeyBall.zip` generated by the importer**. You can also drag this ZIP onto the launcher window.
+6. Allow installation to finish. If the launcher detects your existing MonkeyBall installation, use its replacement option to update that mod.
+7. Enable the installed **MonkeyBall** entry in your active profile. Disable older duplicate MonkeyBall entries and the earlier **MonkeyBallDiscTest** prototype so that a single copy is active.
+8. Start the game through ReSkate Launcher and let any mod preparation finish.
+
+## 4. Start a Monkey Ball course
+
+1. Load into the ReSkate world.
+2. Press **Insert** to open the ReSkate menu, or use your configured menu key. The key can be changed in the launcher's Settings.
+3. Open **Plugins > Monkey Ball 2**.
+4. Find **Original SMB2 stages**.
+5. Choose a **Course**, such as **Challenge · Beginner**, then select the first stage in the **Stage** list.
+6. Enable **Continue through course** if you want the run to progress through the course. Set **Starting lives** and **Continues** before starting a new run.
+7. Click **PLAY SELECTED STAGE**. Close the ReSkate menu if it is still covering the game.
+8. Use the controller's **left stick** or **WASD** to tilt. **LB + RB** returns to ReSkate. The plugin also has a **RETURN TO RESKATE** button during a run.
+
+The plugin menu includes monkey selection, ball colour and sound-volume settings. **PRACTISE SELECTED FLOOR** starts practice for the selected stage.
+
+## 5. Use the arcade cabinet
+
+1. Open **Plugins > Monkey Ball 2** while outside an active Monkey Ball run.
+2. Under **Monkey Ball arcade cabinet**, click **Spawn monkey ball cabinet**.
+3. Choose the course and stage under **Original SMB2 stages**.
+4. Walk up to the cabinet and use the interaction prompt, or click **Play cabinet** in the plugin menu while nearby.
+5. The cabinet uses your selected course and stage. The menu provides **Leave cabinet** while you are playing and **Remove cabinet** when your cabinet is unoccupied.
+
+Players joining a spectator test need the mod and their locally imported assets installed. Live multiplayer and cabinet spectating still need release-candidate playtesting.
+
+## Troubleshooting
+
+| What you see | What to check |
+| --- | --- |
+| The importer requests USA `GM2E8P` | Check the edition and region of the disc image against the requirements above. |
+| Dragging the image does not start the build | Double-click `Build Monkey Ball.cmd` and paste the full image path at the prompt. |
+| `Output already exists` | Extract the importer to a fresh folder for another build, or use the command-line option below with a new output filename. |
+| Progress has reached 218 stages, but the window is still busy | Let the later character, audio, HUD and packaging phases finish. Wait for the final `Created ... MonkeyBall.zip` message. |
+| `runtime\python.exe` is missing | Extract the complete portable importer asset from Releases and keep all its folders together. |
+| The game shows import/setup guidance | Install and enable the full `MonkeyBall.zip` generated by the importer. Check for a second enabled setup-only copy in the Mods list. |
+| Monkey Ball is missing from the in-game plugin menu | Check that the mod is enabled in the profile you launched, then start the game through ReSkate Launcher. |
+| The importer reports another error | Record the final error text and conversion phase and include them when opening a GitHub issue. |
+
+For a new output name with the portable kit, open a terminal in its extracted folder and run
+
+```powershell
+.\runtime\python.exe -B .\import_smb2.py "C:\Games\Super Monkey Ball 2 (USA).rvz" "C:\Games\MonkeyBall-new.zip"
+```
 
 ## Release candidate
 
-Version 0.28.0 packages the r21 gameplay code with disc conversion and setup guidance. The HUD and other graphics come from the selected USA disc, preserving the r21 screen layout. Cabinet photographs and artwork are included with permission confirmed by Sophie on 10 December 2026.
+Version 0.28.0 packages the r21 gameplay code with disc conversion and setup guidance. Graphics come from the selected USA disc, preserving the r21 screen layout. Cabinet photographs and artwork are included with permission confirmed by Sophie on 10 December 2026.
 
 A clean disc build passed. All 218 stage bundles loaded through the native model parser, every referenced model texture was present, and animation seeking passed for all four monkeys. Live gameplay and multiplayer checks remain pending. An older replay test fails at the same assertion against both r21 and this candidate. See [verification.json](verification.json).
 
+The generated full-mod ZIP contains locally converted game assets for your installation.
+
 ## Source
 
-The converter lives in `importer/`, and the plugin template lives in `importer/template/`. To build from a source checkout, install Python 3.12 and the packages in `importer/requirements.txt`, then run
+The converter lives in `importer/`, and the plugin template lives in `importer/template/`. A source checkout uses Python 3.12 and the packages listed in `importer/requirements.txt`. From the repository root, run
 
 ```powershell
 python importer/import_smb2.py "path/to/game.iso" "path/to/new/MonkeyBall.zip"
 ```
 
-The portable release includes Python, NumPy and Pillow. The DSP helper source is `importer/converter/dsp_to_wave.cpp`. The compressed-disc reader is pinned to nodtool v2.0.0-alpha.12. Its notices and the CC0 notices for the SMB2 reference projects accompany the importer.
-
-The generated full-mod ZIP contains locally converted game assets for the user's installation. The Thunderstore candidate supplies the plugin and permitted cabinet resources, with setup guidance before a disc import.
+The DSP helper source is `importer/converter/dsp_to_wave.cpp`. The compressed-disc reader is pinned to nodtool v2.0.0-alpha.12. Its notices and the CC0 notices for the SMB2 reference projects accompany the importer.

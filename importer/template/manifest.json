@@ -1,0 +1,7 @@
+{
+  "name": "MonkeyBall",
+  "version_number": "0.28.0",
+  "website_url": "",
+  "description": "Super Monkey Ball 2 rolling game and spectator cabinet. Import a USA game disc before playing.",
+  "dependencies": []
+}

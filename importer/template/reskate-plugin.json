@@ -1,0 +1,43 @@
+{
+  "api": 1,
+  "entry": "plugin/main.lua",
+  "side": "client",
+  "permissions": [
+    "overlay",
+    "menu",
+    "storage",
+    "console",
+    "input",
+    "camera",
+    "skater.read",
+    "skater.control",
+    "events.skater",
+    "board",
+    "trainer",
+    "world.raycast",
+    "viewmodel",
+    "skater.teleport",
+    "audio",
+    "hud",
+    "session.read",
+    "net.session",
+    "world.entities"
+  ],
+  "resident": [
+    {
+      "bundle": "win32/levels/game/dingolevel_root/dingolevel_root",
+      "roots": [
+        "world/custom/dingolevel_reskate_smb2_arcade_r19/",
+        "levels/game/dingolevel_reskate_smb2_arcade_r19/dingolevel_reskate_smb2_arcade_r19/meshvariationdb_win32"
+      ],
+      "shaders": [
+        {
+          "name": "levels/game/dingolevel_reskate_smb2_arcade_r19/dingolevel_reskate_smb2_arcade_r19_win32_shaderstate/shaderblockdepot_6748045137296043854",
+          "roots": [
+            "world/custom/dingolevel_reskate_smb2_arcade_r19/"
+          ]
+        }
+      ]
+    }
+  ]
+}

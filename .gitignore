@@ -1,0 +1,6 @@
+qa/
+clean-test/
+dist/
+__pycache__/
+*.pyc
+MonkeyBall.zip

@@ -1,0 +1,1 @@
+return {wait="APE_SUNERU",yes="APE_CONTINUE_YES",no="APE_CONTINUE_NO"}

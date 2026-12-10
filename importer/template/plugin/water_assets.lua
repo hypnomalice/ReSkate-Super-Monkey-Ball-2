@@ -1,0 +1,1 @@
+return {stages={[18]=true,[19]=true,[20]=true,[21]=true,[22]=true,[23]=true,[24]=true,[25]=true,[26]=true,[27]=true,[301]=true,[302]=true,[303]=true,[304]=true,[305]=true,[306]=true,[307]=true,[308]=true,[309]=true,[310]=true},centre={7.817361597517447e-05,-1085.1426382581535,91.97412466676815}}

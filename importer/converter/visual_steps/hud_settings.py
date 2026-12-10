@@ -1,0 +1,11 @@
+assets.FONTS={
+ 'big':('com',80,72,64,48,96,7,1/512,1/512,72/512,64/512,72),
+ 'text':('com',85,16,16,32,91,12,1/192,1/96,1/12,16/96,16),
+ 'num22':('nml',14,16,24,48,59,5,0,0,.2,1/3,16),
+ 'num24':('nml',13,28,40,48,57,5,0,0,.2,.5,28),
+ 'num12':('nml',6,20,24,48,59,5,0,0,.2,1/3,20),
+ 'speed':('nml',8,16,20,48,57,5,0,0,.2,.5,16),
+ 'white':('nml',10,16,16,48,59,5,0,0,.2,1/3,16)}
+assets.PICTURES={'clock':('nml',15),'clock_ball':('nml',12),'score':('nml',7),'time':('nml',11),
+ 'score_plate':('nml',4),'banana_plate':('nml',2),'life_plate':('nml',3),
+ 'banana_icon':('nml',1),'goal':('nml',17),'banana':('com',12),'kmh':('com',67),'head_aiai':('com',15),'head_blink':('com',25),'head_smile':('com',22),'head_scared':('com',71),'head_happy':('com',28),'head_cry':('com',18)}

@@ -1,0 +1,17 @@
+{
+  "base": "r21-0.27.0",
+  "gameplay_modules_changed": [],
+  "generated_stages": 218,
+  "native_stage_attachments": "218 accepted by current native parser",
+  "audio_one_shots_matching_reference": 151,
+  "music_tracks_matching_reference": 15,
+  "regional_graphics": "USA disc HUD and AiAi geometry replace older PAL-sourced graphics by user choice",
+  "legacy_replay_check": "stage_presentation.lua line 61 fails against both installed r21 and candidate",
+  "live_test": "pending",
+  "clean_disc_build": "passed without r21-resources.zip",
+  "python_sources": "parsed",
+  "model_texture_paths": "all present",
+  "all_four_character_animation_seeks": "passed",
+  "package_status": "local release candidates",
+  "cabinet_permission": "confirmed by Sophie 2026-12-10"
+}

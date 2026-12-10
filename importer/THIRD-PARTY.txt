@@ -1,0 +1,1 @@
+nodtool v2.0.0-alpha.12, MIT OR Apache-2.0. https://github.com/encounter/nod/tree/v2.0.0-alpha.12 . Notices in converter. Python, NumPy and Pillow license files accompany the bundled runtime. Conversion scripts and Luau retain their original author comments and source references.
